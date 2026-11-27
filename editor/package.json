@@ -1,0 +1,28 @@
+{
+  "name": "blyx-gini-impurity",
+  "displayName": "Gini Impurity for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/gini_impurity.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-gini-impurity.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "gini_impurity": {
+    "prefix": "gini_impurity",
+    "body": "gini_impurity(${1:counts})",
+    "description": "Gini Impurity \u00b7 Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero."
+  },
+  "Import gini_impurity": {
+    "prefix": "use_gini_impurity",
+    "body": "use vendor::gini_impurity::gini_impurity;",
+    "description": "Import the installed Gini Impurity module"
+  }
+}
