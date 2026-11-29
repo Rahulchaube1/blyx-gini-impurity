@@ -6,6 +6,9 @@ Compute class impurity from nonnegative class counts. An empty or zero-mass hist
 
 Learning, forecasting and statistics · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-gini-impurity](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-gini-impurity.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-gini-impurity)
+
 ## Function
 
 ```blyx
